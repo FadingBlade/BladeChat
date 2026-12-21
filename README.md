@@ -1,5 +1,15 @@
 # BladeChat
 
+<div align="center">
+
+**FADING BLADE · SOFTWARE**
+
+[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeChat) · [Report an issue](https://github.com/FadingBlade/BladeChat/issues)
+
+</div>
+
+---
+
 LAN terminal chat.
 
 ## Install
@@ -60,3 +70,14 @@ If rooms can't find each other:
 **Windows:** Delete `%USERPROFILE%\.BladeChat` and remove it from PATH in System Settings.
 
 (Or just you know chat uninstall)
+
+
+---
+
+<div align="center">
+
+**A Fading Blade project**
+
+[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
+
+</div>
