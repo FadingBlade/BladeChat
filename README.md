@@ -10,7 +10,7 @@
 
 ---
 
-A lightweight LAN chat application for the terminal, with public rooms, private rooms, password-protected rooms, and local network discovery.
+AA lightweight LAN chat application for the terminal, with public rooms, private rooms, password-protected rooms, and local network discovery.
 
 ## Install
 
@@ -70,6 +70,8 @@ If rooms can't find each other:
 **Windows:** Delete `%USERPROFILE%\.BladeChat` and remove it from PATH in System Settings.
 
 (Or just you know chat uninstall)
+
+---
 
 ---
 
