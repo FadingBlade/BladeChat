@@ -10,16 +10,6 @@
 
 ---
 
-<div align="center">
-
-**FADING BLADE · SOFTWARE**
-
-[Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeChat) · [Report an issue](https://github.com/FadingBlade/BladeChat/issues)
-
-</div>
-
----
-
 LAN terminal chat.
 
 ## Install
