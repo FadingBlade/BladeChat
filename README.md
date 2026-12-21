@@ -1,4 +1,4 @@
-# BladeChat
+# Blade Chat
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 ---
 
-LAN terminal chat.
+A lightweight LAN chat application for the terminal, with public rooms, private rooms, password-protected rooms, and local network discovery.
 
 ## Install
 
@@ -71,17 +71,9 @@ If rooms can't find each other:
 
 (Or just you know chat uninstall)
 
-
 ---
 
-<div align="center">
-
-**A Fading Blade project**
-
-[GitHub Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
-
-</div>
-
+---
 
 ---
 
