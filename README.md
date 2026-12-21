@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**FADING BLADE · SOFTWARE**
+**FADINGBLADE · SOFTWARE**
 
 [Organization](https://github.com/FadingBlade) · [Repository](https://github.com/FadingBlade/BladeChat) · [Report an issue](https://github.com/FadingBlade/BladeChat/issues)
 
@@ -83,7 +83,7 @@ If rooms can't find each other:
 
 <div align="center">
 
-**FADING BLADE · SOFTWARE**
+**FADINGBLADE · SOFTWARE**
 
 [Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
@@ -93,7 +93,7 @@ If rooms can't find each other:
 
 <div align="center">
 
-**FADING BLADE · SOFTWARE**
+**FADINGBLADE · SOFTWARE**
 
 [Organization](https://github.com/FadingBlade) · [All repositories](https://github.com/orgs/FadingBlade/repositories)
 
