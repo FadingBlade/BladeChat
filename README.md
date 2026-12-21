@@ -75,18 +75,6 @@ If rooms can't find each other:
 
 ---
 
----
-
----
-
----
-
-
-
----
-
----
-
 <div align="center">
 
 **FADINGBLADE · SOFTWARE**
